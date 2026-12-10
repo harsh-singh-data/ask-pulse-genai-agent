@@ -36,6 +36,4 @@ flowchart TD
 <!--/AUTO-->
 
 ## Related work
-- **LoRA fine-tuning:** extracted fields from financial PDFs at **85% accuracy** with Qwen and Llama small models, behind eval gates
-- **Agent patterns benchmark:** compared planner–executor and reflection loops against single-call on accuracy, latency and cost by tracing runs
 - **LLM SQL assistant (Piramal Pharma):** built on a LoRA-tuned model for Piramal PCH's whole sales and supply-chain team
