@@ -26,9 +26,14 @@ flowchart TD
 - **Guardrails.** Out-of-scope or unanswerable questions get a clear "can't answer" instead of a guess.
 - **compare_metrics tool.** Handles cross-metric questions (for example the MT vs E-Com gap) with ranked contributors and a chart.
 
-## Results
-- Raised accuracy from **28/30 to 30/30** on a **golden question set** by adding the number verifier and guardrails
-- Lets managers ask **live sales data in plain English**, with answers tied to the same numbers as the boards
+<!--AUTO-->
+## All results
+- Let managers ask **live sales data in plain English** by shipping **Ask Pulse**, an LLM agent over a curated catalog
+- Raised accuracy **28/30 to 30/30** on a **golden question set** by adding a **number verifier** and guardrails
+- Answered cross-metric questions (MT vs E-Com gap) by adding a **compare_metrics tool** with ranked charts
+- Compared **planner-executor and reflection loops** vs **single-call** on accuracy, latency and cost by tracing runs
+- Extracted fields from **financial PDFs** at **85% accuracy** with **Qwen and Llama** small models by **LoRA fine-tuning** behind eval gates
+<!--/AUTO-->
 
 ## Related work
 - **LoRA fine-tuning:** extracted fields from financial PDFs at **85% accuracy** with Qwen and Llama small models, behind eval gates
