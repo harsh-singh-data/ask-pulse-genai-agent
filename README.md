@@ -33,6 +33,7 @@ flowchart TD
 - Answered cross-metric questions (MT vs E-Com gap) by adding a **compare_metrics tool** with ranked charts
 - Compared **planner-executor and reflection loops** vs **single-call** on accuracy, latency and cost by tracing runs
 - Extracted fields from **financial PDFs** at **85% accuracy** with **Qwen and Llama** small models by **LoRA fine-tuning** behind eval gates
+- Gave **Piramal PCH's whole sales and supply-chain team** live answers by building an **LLM SQL assistant** on a **LoRA-tuned** model
 <!--/AUTO-->
 
 ## Related work
